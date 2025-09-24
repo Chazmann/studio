@@ -31,7 +31,7 @@ const initialMessages: ChatMessage[] = [
     role: 'assistant',
     content: (
       <span>
-        ¡Hola! Soy EscuelaBot. Por favor, selecciona una modalidad y un ciclo
+        ¡Hola! Soy RoberBot. Por favor, selecciona una modalidad y un ciclo
         para que pueda ayudarte mejor.
       </span>
     ),
@@ -173,7 +173,7 @@ export default function ChatPanel({ onClose }: { onClose: () => void }) {
         <div className="flex items-center gap-3">
           <Bot className="h-7 w-7 text-primary" />
           <div>
-            <CardTitle className="font-headline text-xl">EscuelaBot</CardTitle>
+            <CardTitle className="font-headline text-xl">RoberBot</CardTitle>
             <CardDescription>Asistente virtual</CardDescription>
           </div>
         </div>

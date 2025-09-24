@@ -16,8 +16,10 @@ export default function Home() {
         <Card className="shadow-2xl">
           <CardHeader>
             <CardTitle className="font-headline text-3xl sm:text-4xl text-center text-foreground">
-              Bienvenido a EscuelaBot
+              Bienvenido a RoberBot
+              
             </CardTitle>
+            <h6 className="text-center">Comunidad Educativa Roberto Arlt</h6>
             <CardDescription className="text-center pt-2 text-base">
               Su asistente virtual para resolver todas sus dudas. <br />
               Haga clic en el icono de chat en la esquina inferior derecha para

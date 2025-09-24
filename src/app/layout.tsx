@@ -5,7 +5,7 @@ import ChatWidget from '@/components/chat/ChatWidget';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'EscuelaBot',
+  title: 'RoberBot',
   description: 'Un chatbot para instituciones escolares',
 };
 
